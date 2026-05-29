@@ -1,0 +1,1 @@
+import{T as e,c as t}from"./index-BAbE8Qk-.js";var n=e();function r({className:e,...r}){return(0,n.jsx)(`div`,{className:t(`animate-pulse rounded-lg bg-muted`,e),...r})}export{r as t};
