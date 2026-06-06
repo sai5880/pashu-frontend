@@ -1,0 +1,1 @@
+import{T as e}from"./index-BcNkxCah.js";var t=e();function n(){return(0,t.jsx)(`div`,{className:`flex flex-col items-center justify-center py-20`,children:(0,t.jsx)(`p`,{className:`text-lg font-semibold text-muted-foreground`,children:`Page not found`})})}export{n as default};
